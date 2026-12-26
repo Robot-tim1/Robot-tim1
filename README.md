@@ -1,8 +1,8 @@
 ## Christopher Erik Smith
 
-Started learning to code at the start of February 2026 and haven't stopped since and looking forward to make my passion a career.  
+Started learning to code at the start of February 2026.  
 
-Currently taking the [Boot.dev](https://boot.dev) Back-end Developer Path.
+Currently taking the [Boot.dev](https://boot.dev) Back-end Developer Path and learning Godot.
 
 I know
   - Go
